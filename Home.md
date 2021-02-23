@@ -95,14 +95,15 @@ creates
 
 a concept is a collection of instances
 
-`'isa` describes an is-an-instance-of relation
-`'gen` describes an is-a-generalization-of relation
+* `'isa` describes an is-an-instance-of relation
+* `'gen` describes an is-a-generalization-of relation
 ```
 'isa 'felix 'cat
 'gen 'animal 'cat
 ```
 
 felix belongs to the cat collection
+
 every instance of cat is an instance of animal
 
 
