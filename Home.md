@@ -1,9 +1,7 @@
-Welcome to the Jamie wiki!
-
 # draft
 
 
-
+## basics
 
 the natural order is
 ```
@@ -11,7 +9,7 @@ predicate subject object
 ```
 
 
-
+## literal
 
 a literal triple is 
 ```
@@ -19,7 +17,7 @@ a literal triple is
 ```
 
 
-
+## anonymous instances
 
 a simple word creates an anonymous instance
 ```
@@ -36,9 +34,9 @@ creates
 ```
 
 
+## labels
 
-
-the instance can be saved for later use
+the instance can be labelled for later use
 ```
 a x:b c
 d x e
@@ -60,7 +58,7 @@ x now references `b/0`
 
 
 
-
+## names
 
 named instances are created with a slash
 ```
@@ -77,7 +75,7 @@ creates
 ```
 
 
-
+## quotes
 
 a quoted word makes a direct reference
 ```
@@ -93,7 +91,7 @@ creates
 ```
 
 
-
+## isa & gen
 
 a concept is a collection of instances
 
