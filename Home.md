@@ -54,7 +54,7 @@ creates
 [ b/0 d/0 e/0 ]
 ```
 
-x now references `b/0`
+`x` now references `b/0`
 
 
 
